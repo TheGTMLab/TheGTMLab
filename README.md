@@ -12,7 +12,7 @@ B2B tech startups and scaleups · The GTM Lab · Los Angeles, CA</p>
 </p>
 
 I help B2B tech startups and scaleups find and reach the right customers:
-ICP validation, TAM scoring, audience research and outbound. Open to brand partnerships.
+ICP validation, TAM scoring, audience research and outbound.
 
 ## Free resources
 
