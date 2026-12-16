@@ -21,7 +21,6 @@ Open-source tools from my own GTM work. Use them, fork them, adapt them to your 
 | Resource | What it does |
 |---|---|
 | [rhea-quinn](https://github.com/TheGTMLab/rhea-quinn) | Open-source TAM scorer. Researches and qualifies companies for outreach from the terminal. |
-| [Mesh](https://github.com/TheGTMLab/Mesh) | Open-source GTM data infrastructure for building, enriching, scoring, and activating account and contact data. |
 | [radar](https://github.com/TheGTMLab/radar) | Find the signal. Ship the post. Content planning from the posts your audience and top creators already engage with. |
 
 ## Currently
