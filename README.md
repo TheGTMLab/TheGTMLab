@@ -13,6 +13,7 @@ Open-source tools from my own GTM work.
 
 | Resource | What it does |
 |---|---|
+| ⭐ **[SaaS Founder Resources](https://thegtmlab.github.io/saas-founder-resources/)** | Curated hub of 60+ free links for funding, investors, fundraising, valuation, pitch decks, GTM and lead gen. Searchable, with a CSV download. |
 | [rhea-quinn](https://github.com/TheGTMLab/rhea-quinn) | Open-source TAM scorer. Researches and qualifies companies for outreach from the terminal. |
 | [radar](https://github.com/TheGTMLab/radar) | Content planning from the posts your audience and top creators already engage with. |
 
