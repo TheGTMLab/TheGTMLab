@@ -13,7 +13,6 @@ Open-source tools from my own GTM work.
 
 <!--banner-->
 <p align='center'><a href='https://thegtmlab.github.io/saas-founder-resources/'><img src='assets/featured-glow.svg' alt='SaaS Founder Resources (glow)' width='840'></a></p>
-<p align='center'><a href='https://thegtmlab.github.io/saas-founder-resources/'><img src='assets/featured-glass.svg' alt='SaaS Founder Resources (glass)' width='840'></a></p>
 <!--/banner-->
 
 | Resource | What it does |
