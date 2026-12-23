@@ -11,6 +11,11 @@
 
 Open-source tools from my own GTM work.
 
+<!--banner-->
+<p align='center'><a href='https://thegtmlab.github.io/saas-founder-resources/'><img src='assets/featured-glow.svg' alt='SaaS Founder Resources (glow)' width='840'></a></p>
+<p align='center'><a href='https://thegtmlab.github.io/saas-founder-resources/'><img src='assets/featured-glass.svg' alt='SaaS Founder Resources (glass)' width='840'></a></p>
+<!--/banner-->
+
 | Resource | What it does |
 |---|---|
 | ⭐ **[SaaS Founder Resources](https://thegtmlab.github.io/saas-founder-resources/)** | Curated hub of 60+ free links for funding, investors, fundraising, valuation, pitch decks, GTM and lead gen. Searchable, with a CSV download. |
